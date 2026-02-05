@@ -1,0 +1,98 @@
+/* ---------- CONTENEDOR DE PÁGINA ---------- */
+.sitemap-page {
+  min-height: calc(100vh - 200px);
+  color: #e8e8f0;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- ENCABEZADO UNIFICADO ---------- */
+.sitemap-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+}
+
+.sitemap-header h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #f5f5fa;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.sitemap-header p {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: #a5a5b8;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ---------- GRID DE MAPA DEL SITIO ---------- */
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.sitemap-column {
+  background: rgba(26, 26, 46, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  border-radius: 1rem;
+  padding: 2rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover */
+.sitemap-column:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139, 92, 246, 0.4);
+  box-shadow: 0 12px 32px rgba(139, 92, 246, 0.2);
+  background: rgba(26, 26, 46, 0.6);
+}
+
+/* Título */
+.sitemap-column h3 {
+  color: #f5f5fa;
+  font-size: 1.375rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  transition: color 0.3s ease;
+  letter-spacing: -0.01em;
+}
+
+.sitemap-column:hover h3 {
+  color: #a78bfa;
+}
+
+/* Items */
+.sitemap-column li {
+  font-size: 0.9375rem;
+  color: #a5a5b8;
+  margin-bottom: 0.625rem;
+  transition: all 0.25s ease;
+  list-style: none;
+  padding-left: 0.5rem;
+}
+
+.sitemap-column li::before {
+  content: '→';
+  margin-right: 0.5rem;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  color: #8b5cf6;
+}
+
+/* Micro-interacción */
+.sitemap-column li:hover {
+  transform: translateX(4px);
+  color: #e8e8f0;
+}
+
+.sitemap-column li:hover::before {
+  opacity: 1;
+}

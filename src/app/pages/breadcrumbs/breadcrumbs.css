@@ -1,0 +1,95 @@
+.breadcrumbs-page {
+  min-height: calc(100vh - 200px);
+  color: #e8e8f0;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- ENCABEZADO UNIFICADO (estilo común para todas las páginas) ---------- */
+.breadcrumbs-header,
+.page-header,
+.sitemap-header,
+.menu-header,
+.header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+}
+
+.breadcrumbs-header h1,
+.page-header h1,
+.sitemap-header h1,
+.menu-header h1,
+.header h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #f5f5fa;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.breadcrumbs-header p,
+.page-header p,
+.sitemap-header p,
+.menu-header p,
+.header p {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: #a5a5b8;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Cards */
+.breadcrumb-card {
+  background: rgba(26, 26, 46, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.breadcrumb-card:hover {
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.15);
+}
+
+/* Label */
+.label {
+  display: block;
+  font-size: 0.875rem;
+  color: #a78bfa;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #c5c5d5;
+  transition: color 0.25s ease;
+}
+
+.breadcrumb a:hover {
+  color: #a78bfa;
+}
+
+.breadcrumb .current {
+  color: #a5a5b8;
+  font-weight: 500;
+}
+    

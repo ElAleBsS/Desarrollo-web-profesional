@@ -1,0 +1,83 @@
+.menu-fullscreen {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e8e8f0;
+  padding: 4rem 2rem;
+}
+
+/* Contenedor */
+.menu-wrapper {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* ---------- ENCABEZADO UNIFICADO ---------- */
+.menu-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+}
+
+.menu-header h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #f5f5fa;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.menu-header p {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  color: #a5a5b8;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjetas */
+.menu-item {
+  padding: 2rem;
+  background: rgba(26, 26, 46, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139, 92, 246, 0.4);
+  background: rgba(26, 26, 46, 0.6);
+  box-shadow: 0 12px 32px rgba(139, 92, 246, 0.2);
+}
+
+/* Texto dentro de tarjetas */
+.menu-item h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+  color: #f5f5fa;
+  transition: color 0.3s ease;
+}
+
+.menu-item:hover h3 {
+  color: #a78bfa;
+}
+
+.menu-item p {
+  font-size: 0.9375rem;
+  color: #a5a5b8;
+  line-height: 1.6;
+}
